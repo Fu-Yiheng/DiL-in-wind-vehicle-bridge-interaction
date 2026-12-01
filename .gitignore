@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# figures written by the examples
+examples/output/
+
+# internal preparation notes (not for publication)
+_PREP_NOTES*
